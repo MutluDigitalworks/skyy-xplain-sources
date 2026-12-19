@@ -9,5 +9,6 @@ Wähle eine Folge. Die Zeitmarken zeigen dir, wo du die Quellen, Rechenwege und 
 | 01 | [What If Every Nuclear Weapon Exploded at Once?](en/01.md) | [Was wäre, wenn alle Atombomben der Welt gleichzeitig explodierten?](de/01.md) |
 | 02 | [Why Britain Wanted to Build an Aircraft Carrier Out of Ice](en/02.md) | [Warum Großbritannien einen Flugzeugträger aus Eis bauen wollte](de/02.md) |
 | 03 | [Why Russia Tried to Turn Night Into Day](en/03.md) | [Wie Russland die Nacht zum Tag machen wollte](de/03.md) |
+| 04 | [What If Earth Stopped Spinning for 5 Seconds?](en/04.md) | [Was wäre, wenn die Erde für fünf Sekunden aufhören würde, sich zu drehen?](de/04.md) |
 
 Created by [SKYY Xplain](https://www.youtube.com/@SKYY-Xplain)
