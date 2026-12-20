@@ -12,5 +12,6 @@ Wähle eine Folge. Die Zeitmarken zeigen dir, wo du die Quellen, Rechenwege und 
 | 04 | [What If Earth Stopped Spinning for 5 Seconds?](en/04.md) | [Was wäre, wenn die Erde für fünf Sekunden aufhören würde, sich zu drehen?](de/04.md) |
 | 05 | [The Dam Held. The Town Vanished. · Vajont, 1963](en/05.md) | [Die Staumauer hielt. Die Stadt verschwand. · Vajont, 1963](de/05.md) |
 | 06 | [What If Your Immune System Vanished?](en/06.md) | [Was wäre, wenn dein Immunsystem plötzlich verschwinden würde?](de/06.md) |
+| 07 | [Why Are There Two Koreas?](en/07.md) | [Warum wurde Korea geteilt?](de/07.md) |
 
 Created by [SKYY Xplain](https://www.youtube.com/@SKYY-Xplain)
