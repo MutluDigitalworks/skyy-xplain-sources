@@ -14,5 +14,6 @@ Wähle eine Folge. Die Zeitmarken zeigen dir, wo du die Quellen, Rechenwege und 
 | 06 | [What If Your Immune System Vanished?](en/06.md) | [Was wäre, wenn dein Immunsystem plötzlich verschwinden würde?](de/06.md) |
 | 07 | [Why Are There Two Koreas?](en/07.md) | [Warum wurde Korea geteilt?](de/07.md) |
 | 08 | [What If Earth Had Rings Like Saturn?](en/08.md) | [Was wäre, wenn die Erde Ringe wie der Saturn hätte?](de/08.md) |
+| 09 | [The Secret City Under Greenland’s Ice](en/09.md) | [Die geheime Stadt unter Grönlands Eis](de/09.md) |
 
 Created by [SKYY Xplain](https://www.youtube.com/@SKYY-Xplain)
