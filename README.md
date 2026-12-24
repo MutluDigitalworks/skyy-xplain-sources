@@ -16,5 +16,6 @@ Wähle eine Folge. Die Zeitmarken zeigen dir, wo du die Quellen, Rechenwege und 
 | 08 | [What If Earth Had Rings Like Saturn?](en/08.md) | [Was wäre, wenn die Erde Ringe wie der Saturn hätte?](de/08.md) |
 | 09 | [The Secret City Under Greenland’s Ice](en/09.md) | [Die geheime Stadt unter Grönlands Eis](de/09.md) |
 | 10 | [How the Ottomans Moved Warships Over Land](en/10.md) | [Wie die Osmanen ihre Kriegsschiffe über Land bewegten](de/10.md) |
+| 11 | [What If All the Oceans Suddenly Disappeared?](en/11.md) | [Was wäre, wenn alle Ozeane plötzlich verschwinden würden?](de/11.md) |
 
 Created by [SKYY Xplain](https://www.youtube.com/@SKYY-Xplain)
