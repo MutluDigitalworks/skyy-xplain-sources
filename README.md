@@ -18,4 +18,24 @@ Wähle eine Folge. Die Zeitmarken zeigen dir, wo du die Quellen, Rechenwege und 
 | 10 | [How the Ottomans Moved Warships Over Land](en/10.md) | [Wie die Osmanen ihre Kriegsschiffe über Land bewegten](de/10.md) |
 | 11 | [What If All the Oceans Suddenly Disappeared?](en/11.md) | [Was wäre, wenn alle Ozeane plötzlich verschwinden würden?](de/11.md) |
 
+## YouTube Shorts
+
+Each Short has its own timestamps, sources and audio credits.
+
+Zu jedem Short gibt es eigene Zeitmarken, Quellen und Tonbelege.
+
+| № | English | Deutsch |
+| --- | --- | --- |
+| S01 | [What Does a Minute of Sunlight Have in Common with 12,187 Warheads?](en/S01.md) | [Was hat eine Minute Sonnenlicht mit 12.187 Sprengköpfen gemeinsam?](de/S01.md) |
+| S02 | [Britain’s Plan for an Aircraft Carrier Made of Ice](en/S02.md) | [Großbritanniens Plan für einen Flugzeugträger aus Eis](de/S02.md) |
+| S03 | [A Mirror in Space and 0.6 Seconds of Light](en/S03.md) | [Ein Spiegel im All und 0,6 Sekunden Licht](de/S03.md) |
+| S04 | [Earth Stops. The Marble Keeps Going.](en/S04.md) | [Die Erde hält an. Die Murmel fliegt weiter.](de/S04.md) |
+| S05 | [Vajont, 1963 · How the Water Got Past the Dam](en/S05.md) | [Vajont 1963 · Wie das Wasser die Staumauer überwand](de/S05.md) |
+| S06 | [Which Paper Cut Would You Notice?](en/S06.md) | [Welchen Papierschnitt würdest du bemerken?](de/S06.md) |
+| S07 | [How a Border Divided the Kaesong–Seoul Railway](en/S07.md) | [Wie eine Grenze die Bahnstrecke von Kaesong nach Seoul teilte](de/S07.md) |
+| S08 | [A Hair in the Sky, 6,000 Kilometers Wide](en/S08.md) | [Ein 6.000 Kilometer breites Haar am Himmel](de/S08.md) |
+| S09 | [How Many Missiles Reached Camp Century?](en/S09.md) | [Wie viele Raketen erreichten Camp Century?](de/S09.md) |
+| S10 | [How Ottoman Ships Got Past a Harbor Chain](en/S10.md) | [Wie osmanische Schiffe die Hafenkette umgingen](de/S10.md) |
+| S11 | [An Ocean’s Depth in 27 Seconds](en/S11.md) | [In 27 Sekunden zum Meeresboden](de/S11.md) |
+
 Created by [SKYY Xplain](https://www.youtube.com/@SKYY-Xplain)
