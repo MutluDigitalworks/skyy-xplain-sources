@@ -20,9 +20,9 @@ Wähle eine Folge. Die Zeitmarken zeigen dir, wo du die Quellen, Rechenwege und 
 
 ## YouTube Shorts
 
-Each Short has its own timestamps, sources and audio credits.
+These timestamps and credits cover the extended Shorts. Each page links to the sources for the full episode.
 
-Zu jedem Short gibt es eigene Zeitmarken, Quellen und Tonbelege.
+Diese Zeitmarken und Belege gelten für die längeren Shorts. Jede Seite verlinkt auch die Quellen der ganzen Folge.
 
 | № | English | Deutsch |
 | --- | --- | --- |
