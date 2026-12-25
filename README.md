@@ -17,6 +17,7 @@ Wähle eine Folge. Die Zeitmarken zeigen dir, wo du die Quellen, Rechenwege und 
 | 09 | [The Secret City Under Greenland’s Ice](en/09.md) | [Die geheime Stadt unter Grönlands Eis](de/09.md) |
 | 10 | [How the Ottomans Moved Warships Over Land](en/10.md) | [Wie die Osmanen ihre Kriegsschiffe über Land bewegten](de/10.md) |
 | 11 | [What If All the Oceans Suddenly Disappeared?](en/11.md) | [Was wäre, wenn alle Ozeane plötzlich verschwinden würden?](de/11.md) |
+| 12 | [10 Human Body Facts That Are Actually Lies](en/12.md) | [10 vermeintliche Fakten über deinen Körper, die nicht stimmen](de/12.md) |
 
 ## YouTube Shorts
 
