@@ -22,6 +22,7 @@ Wähle eine Folge. Die Zeitmarken zeigen dir, wo du die Quellen, Rechenwege und 
 | 14 | [Hitler's Inner Circle – Who Really Gave the Orders?](en/14.md) | [Hitlers engster Kreis – Wer gab die Befehle?](de/14.md) |
 | 15 | [Why Ancient China Feared the Riders of the Steppe](en/15.md) | [Warum das alte China die Reiter der Steppe fürchtete](de/15.md) |
 | 16 | [What Happens When You Die?](en/16.md) | [Was passiert, wenn du stirbst?](de/16.md) |
+| 17 | [Why Does America Have a Military Base in Cuba?](en/17.md) | [Warum haben die USA einen Militärstützpunkt auf Kuba?](de/17.md) |
 
 ## Pilot
 
