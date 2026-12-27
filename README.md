@@ -21,6 +21,7 @@ Wähle eine Folge. Die Zeitmarken zeigen dir, wo du die Quellen, Rechenwege und 
 | 13 | [10 History Facts That Are Actually Lies](en/13.md) | [10 Geschichtsmythen, die wir für Fakten halten](de/13.md) |
 | 14 | [Hitler's Inner Circle – Who Really Gave the Orders?](en/14.md) | [Hitlers engster Kreis – Wer gab die Befehle?](de/14.md) |
 | 15 | [Why Ancient China Feared the Riders of the Steppe](en/15.md) | [Warum das alte China die Reiter der Steppe fürchtete](de/15.md) |
+| 16 | [What Happens When You Die?](en/16.md) | [Was passiert, wenn du stirbst?](de/16.md) |
 
 ## Pilot
 
