@@ -48,5 +48,9 @@ Diese Zeitmarken und Belege gelten für die längeren Shorts. Jede Seite verlink
 | S09 | [How Many Missiles Reached Camp Century?](en/S09.md) | [Wie viele Raketen erreichten Camp Century?](de/S09.md) |
 | S10 | [How Ottoman Ships Got Past a Harbor Chain](en/S10.md) | [Wie osmanische Schiffe die Hafenkette umgingen](de/S10.md) |
 | S11 | [An Ocean’s Depth in 27 Seconds](en/S11.md) | [In 27 Sekunden zum Meeresboden](de/S11.md) |
+| S12 | [Why Do Veins Look Blue If Blood Is Red?](en/S12.md) | [Warum sehen Venen blau aus, wenn Blut rot ist?](de/S12.md) |
+| S13 | [Which Is Heavier, a Sword or Two Liters of Water?](en/S13.md) | [Was ist schwerer, ein Schwert oder zwei Liter Wasser?](de/S13.md) |
+| S16 | [What Was Still Alive 17 Days After Death?](en/S16.md) | [Was lebte 17 Tage nach dem Tod noch?](de/S16.md) |
+| S17 | [What Did $4,085 Rent in Cuba?](en/S17.md) | [Was pachteten die USA für 4.085 Dollar auf Kuba?](de/S17.md) |
 
 Created by [SKYY Xplain](https://www.youtube.com/@SKYY-Xplain)
