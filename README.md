@@ -24,6 +24,7 @@ Wähle eine Folge. Die Zeitmarken zeigen dir, wo du die Quellen, Rechenwege und 
 | 16 | [What Happens When You Die?](en/16.md) | [Was passiert, wenn du stirbst?](de/16.md) |
 | 17 | [Why Does America Have a Military Base in Cuba?](en/17.md) | [Warum haben die USA einen Militärstützpunkt auf Kuba?](de/17.md) |
 | 18 | [The Secret Deal That Ended the Cuban Missile Crisis](en/18.md) | [Der geheime Deal, der die Kubakrise beendete](de/18.md) |
+| 19 | [Could One Russian Missile Start World War III?](en/19.md) | [Könnte eine einzige russische Rakete den Dritten Weltkrieg auslösen?](de/19.md) |
 
 ## Pilot
 
