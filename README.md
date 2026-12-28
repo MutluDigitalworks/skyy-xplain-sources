@@ -50,6 +50,8 @@ Diese Zeitmarken und Belege gelten für die längeren Shorts. Jede Seite verlink
 | S11 | [An Ocean’s Depth in 27 Seconds](en/S11.md) | [In 27 Sekunden zum Meeresboden](de/S11.md) |
 | S12 | [Why Do Veins Look Blue If Blood Is Red?](en/S12.md) | [Warum sehen Venen blau aus, wenn Blut rot ist?](de/S12.md) |
 | S13 | [Which Is Heavier, a Sword or Two Liters of Water?](en/S13.md) | [Was ist schwerer, ein Schwert oder zwei Liter Wasser?](de/S13.md) |
+| S14 | [Hitler Wasn’t at Wannsee. What Does Page Five Say?](en/S14.md) | [Was steht auf Seite fünf des Wannsee-Protokolls über Hitler?](de/S14.md) |
+| S15 | [How Did an Emperor Get Surrounded While Winning a Chase?](en/S15.md) | [Wie geriet ein Kaiser bei der Verfolgung in einen Hinterhalt?](de/S15.md) |
 | S16 | [What Was Still Alive 17 Days After Death?](en/S16.md) | [Was lebte 17 Tage nach dem Tod noch?](de/S16.md) |
 | S17 | [What Did $4,085 Rent in Cuba?](en/S17.md) | [Was pachteten die USA für 4.085 Dollar auf Kuba?](de/S17.md) |
 
