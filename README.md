@@ -27,6 +27,7 @@ Wähle eine Folge. Die Zeitmarken zeigen dir, wo du die Quellen, Rechenwege und 
 | 19 | [Could One Russian Missile Start World War III?](en/19.md) | [Könnte eine einzige russische Rakete den Dritten Weltkrieg auslösen?](de/19.md) |
 | 20 | [The Epstein Files: What the FBI Letters Left Out](en/20.md) | [Die Epstein-Akten – Was in den FBI-Briefen fehlte](de/20.md) |
 | 21 | [Israel Had Hamas’s Attack Plan. How Was October 7 a Surprise?](en/21.md) | [Israel kannte den Hamas-Plan. Warum überraschte der Angriff am 7. Oktober die Armee?](de/21.md) |
+| 22 | [Why Herpes Never Leaves Your Body](en/22.md) | [Warum Herpes ein Leben lang im Körper bleibt](de/22.md) |
 
 ## Pilot
 
